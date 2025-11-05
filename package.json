@@ -1,0 +1,25 @@
+{
+  "name": "glass-banana",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p $PORT"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.121.5",
+    "@react-three/fiber": "^8.15.14",
+    "@react-three/postprocessing": "^2.15.13",
+    "next": "14.2.5",
+    "postprocessing": "^6.34.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.46",
+    "typescript": "^5.4.5"
+  }
+}

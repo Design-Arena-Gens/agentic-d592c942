@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+html, body {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  background: radial-gradient(1200px 800px at 50% 20%, #3a2615 0%, #24160e 60%, #180f09 100%);
+  color: #f3e5c7;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+main { height: 100%; }
